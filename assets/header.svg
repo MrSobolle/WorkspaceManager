@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216">
+<title>Workspace Manager</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#10192D"/><stop offset="1" stop-color="#202E48"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#64E4D1" opacity=".22"/></pattern>
+</defs>
+<rect width="1080" height="216" rx="20" fill="url(#bg)"/>
+<path d="M692 0h368q20 0 20 20v176q0 20-20 20H692Z" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="52" y="52" font-size="16" font-weight="bold" fill="#64E4D1" letter-spacing="3">BACKGROUND TASKS</text>
+<text x="49" y="125" font-size="58" font-weight="bold" fill="#F5F8FF">Workspace Manager</text>
+<text x="52" y="174" font-size="18" fill="#CDDBEF" letter-spacing="2">WINDOWS 11  /  PLANNING</text>
+</g>
+<circle cx="889" cy="107" r="99" fill="#10192D" stroke="#64E4D1" stroke-opacity=".28"/>
+<g fill="none" stroke="#64E4D1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="889" cy="107" r="62"/><path d="M889 68v39l27 16M835 46l-16 16M943 46l16 16"/></g>
+</svg>
